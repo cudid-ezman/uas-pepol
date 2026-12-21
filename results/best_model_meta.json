@@ -1,14 +1,14 @@
 {
-  "best_model_name": "Gaussian Scratch (QDA / full)",
-  "cv_f1_macro_mean": 0.8881523199096766,
-  "cv_f1_macro_std": 0.009898739655416568,
-  "cv_accuracy_mean": 0.8953854571984436,
-  "cv_accuracy_std": 0.011933247526719828,
-  "tuned_knn_params": {
-    "k": 7,
-    "metric": "manhattan",
-    "weights": "distance",
-    "p": 3
+  "best_model_name": "SVM (RBF, C=10.0, gamma=0.1)",
+  "cv_f1_macro_mean": 0.9338605337105603,
+  "cv_f1_macro_std": 0.008046578711055507,
+  "cv_accuracy_mean": 0.9414518482490273,
+  "cv_accuracy_std": 0.006177165098799086,
+  "best_knn_k": 7,
+  "best_svm_params": {
+    "kernel": "rbf",
+    "C": 10.0,
+    "gamma": 0.1
   },
   "seed": 42,
   "n_splits": 5
