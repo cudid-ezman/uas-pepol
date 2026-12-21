@@ -1,0 +1,58 @@
+project:
+  name: "Klasifikasi Kualitas Air Sungai - Indian Water Quality Data"
+  course: "Pengenalan Pola (PIF251421)"
+  seed: 42
+
+paths:
+  raw_data: "data/water_dataX.csv"
+  results_dir: "results"
+  figures_dir: "results/figures"
+  metrics_cv: "results/metrics_cv.csv"
+  summary: "results/summary.csv"
+  best_model: "results/best_model.joblib"
+
+data:
+  test_size: 0.20
+  stratify: true
+  target_col: "kualitas_air"
+  class_order: ["Baik", "Sedang", "Buruk"]
+  features:
+    - "suhu"
+    - "do"
+    - "ph"
+    - "konduktivitas"
+    - "bod"
+    - "nitrat"
+  log1p_features:
+    - "konduktivitas"
+    - "bod"
+    - "nitrat"
+
+cv:
+  n_splits: 5
+  shuffle: true
+  scoring:
+    - "accuracy"
+    - "precision_macro"
+    - "recall_macro"
+    - "f1_macro"
+
+feature_reduction:
+  method: "pca"
+  n_components: [2, 3, 4, 5]
+
+models:
+  dummy:
+    strategy: "most_frequent"
+  knn:
+    k_values: [1, 3, 5, 7, 9, 11, 15, 21]
+    metrics: ["euclidean", "manhattan", "minkowski", "chebyshev"]
+    minkowski_p: 3
+    weights: ["uniform", "distance"]
+  gaussian:
+    variants: ["full", "pooled", "diag"]   # QDA, LDA, Gaussian Naive Bayes
+    var_smoothing: 1.0e-9
+
+plots:
+  dpi: 150
+  format: "png"
