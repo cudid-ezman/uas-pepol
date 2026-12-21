@@ -134,9 +134,12 @@ def evaluate_holdout(fitted_model, X_train, y_train, X_test, y_test, config: dic
         order_idx = [list(fitted_model.classes_).index(c) for c in class_order]
         proba_ordered = proba[:, order_idx]
         result["y_proba_ordered"] = proba_ordered
+        sorted_labels = sorted(class_order)
+        sorted_idx = [list(fitted_model.classes_).index(c) for c in sorted_labels]
+        proba_sorted = proba[:, sorted_idx]
         result["roc_auc_ovr_macro"] = float(
             roc_auc_score(
-                y_test, proba_ordered, multi_class="ovr", average="macro", labels=class_order
+                y_test, proba_sorted, multi_class="ovr", average="macro", labels=sorted_labels
             )
         )
     return result

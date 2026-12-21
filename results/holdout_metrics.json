@@ -1,0 +1,42 @@
+{
+  "train_accuracy": 0.9000780640124902,
+  "train_f1_macro": 0.8921559616071515,
+  "test_accuracy": 0.8940809968847352,
+  "test_precision_macro": 0.9120345842531273,
+  "test_recall_macro": 0.9001374891922156,
+  "test_f1_macro": 0.9038871689026488,
+  "report": {
+    "Baik": {
+      "precision": 0.96,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.9411764705882353,
+      "support": 52.0
+    },
+    "Sedang": {
+      "precision": 0.8344370860927153,
+      "recall": 0.9402985074626866,
+      "f1-score": 0.8842105263157894,
+      "support": 134.0
+    },
+    "Buruk": {
+      "precision": 0.9416666666666667,
+      "recall": 0.837037037037037,
+      "f1-score": 0.8862745098039215,
+      "support": 135.0
+    },
+    "accuracy": 0.8940809968847352,
+    "macro avg": {
+      "precision": 0.9120345842531273,
+      "recall": 0.9001374891922156,
+      "f1-score": 0.9038871689026488,
+      "support": 321.0
+    },
+    "weighted avg": {
+      "precision": 0.8998740484000743,
+      "recall": 0.8940809968847352,
+      "f1-score": 0.894306684798858,
+      "support": 321.0
+    }
+  },
+  "roc_auc_ovr_macro": 0.9764471830275565
+}

@@ -1,0 +1,15 @@
+{
+  "best_model_name": "Gaussian Scratch (QDA / full)",
+  "cv_f1_macro_mean": 0.8881523199096766,
+  "cv_f1_macro_std": 0.009898739655416568,
+  "cv_accuracy_mean": 0.8953854571984436,
+  "cv_accuracy_std": 0.011933247526719828,
+  "tuned_knn_params": {
+    "k": 7,
+    "metric": "manhattan",
+    "weights": "distance",
+    "p": 3
+  },
+  "seed": 42,
+  "n_splits": 5
+}
