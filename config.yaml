@@ -14,8 +14,10 @@ paths:
 data:
   test_size: 0.20
   stratify: true
-  target_col: "kualitas_air"
+  target_col: "kelas"
   class_order: ["Baik", "Sedang", "Buruk"]
+  meta_cols: ["kode", "lokasi", "negara_bagian", "tahun"]
+  leakage_cols: ["wqi", "fecal_coliform", "total_coliform"]
   features:
     - "suhu"
     - "do"
@@ -50,7 +52,8 @@ models:
     minkowski_p: 3
     weights: ["uniform", "distance"]
   gaussian:
-    variants: ["full", "pooled", "diag"]   # QDA, LDA, Gaussian Naive Bayes
+    variants: ["full", "pooled", "diag"]
+    reg_param: 0.0
     var_smoothing: 1.0e-9
 
 plots:
