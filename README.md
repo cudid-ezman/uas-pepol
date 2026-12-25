@@ -77,7 +77,14 @@ uas-pepol/
    2. `notebooks/02_praproses_fitur.ipynb`
    3. `notebooks/03_pemodelan.ipynb`
    4. `notebooks/04_evaluasi_tradeoff.ipynb`
-
+5. Buka terminal dan jalan kan perintah ini untuk menjalankan notebooks ipynbnya :
+```bash
+   source .venv/bin/activate
+   for nb in notebooks/0*.ipynb; do
+      jupyter nbconvert --to notebook --execute --inplace "$nb" || break
+   done
+git status
+```
 Seluruh metrik CV, ringkasan hasil, grafik PNG (>= 150 dpi), dan model terbaik otomatis tersimpan di folder `results/`.
 
 ## Alur Kerja Git (Kolaborasi Tim)
