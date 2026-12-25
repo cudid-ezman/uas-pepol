@@ -19,7 +19,7 @@ Klasifikasi kualitas air sungai (*Baik*, *Sedang*, *Buruk*) menggunakan dataset 
 - **Nama:** Indian Water Quality Data (`water_dataX.csv`)
 - **Tautan Sumber:** https://www.kaggle.com/datasets/anbarivan/indian-water-quality-data
 - **Pembuat & Tahun:** Anbarivan N. L. (Kaggle); data pemantauan kualitas air sungai India tahun 2005–2014
-- **Lisensi:** Anbarivan N. L. *(verifikasi ulang label lisensi resmi di halaman Kaggle sebelum penyebaran ulang)*
+- **Lisensi:** Anbarivan N. L. (sesuai arahan dosen pengampu)
 - **Cara Mendapatkan:** Unduh `water_dataX.csv` dari tautan di atas dan letakkan di `data/water_dataX.csv` (jika belum tersedia di repositori).
 
 ## Struktur Folder
@@ -33,7 +33,7 @@ uas-pepol/
 │   ├── __init__.py
 │   ├── data.py                  # pemuatan, pembersihan, split stratified 80/20
 │   ├── features.py              # Pipeline imputasi median, log1p, StandardScaler, PCA
-│   ├── models.py                # pipeline Dummy, GNB, k-NN, SVM, grid & P2 (+ arsip scratch)
+│   ├── models.py                # pipeline Dummy, GNB, k-NN, SVM, grid & P2
 │   ├── evaluate.py              # Stratified/Group CV, GridSearchCV, holdout, error analysis
 │   └── plots.py                 # utilitas grafik PNG (>= 150 dpi)
 ├── notebooks/
@@ -65,7 +65,7 @@ uas-pepol/
    git clone https://github.com/cudid-ezman/uas-pepol.git
    cd uas-pepol
    ```
-2. Buat virtual environment dan pasang dependensi (Python >= 3.10):
+2. Buat virtual environment dan pasang dependensi (Python >= 3.12):
    ```bash
    python3 -m venv .venv
    source .venv/bin/activate
